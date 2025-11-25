@@ -1,0 +1,139 @@
+/* Fondo general */
+.contacto {
+  background: linear-gradient(135deg, #ffc7e6, #ffe6f3);
+  padding: 4rem 2rem;
+  animation: fadeIn 1.2s ease;
+}
+
+/* Contenedor */
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.65);
+  padding: 3rem;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(255, 150, 200, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Brillitos */
+.container::before,
+.container::after {
+  content: "✨";
+  position: absolute;
+  font-size: 2.7rem;
+  color: #ff9ad5;
+  opacity: 0.6;
+  animation: sparkle 3s infinite ease-in-out;
+}
+
+.container::before {
+  top: 10px;
+  left: 15px;
+}
+
+.container::after {
+  bottom: 15px;
+  right: 20px;
+}
+
+/* Título */
+.titulo-contacto {
+  font-size: 3rem;
+  text-align: center;
+  color: #d63384;
+  margin-bottom: 1rem;
+  animation: slideInDown 1s ease;
+}
+
+/* Descripción */
+.descripcion-contacto {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #ac4c78;
+  margin-bottom: 2.5rem;
+}
+
+/* Formulario */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Inputs */
+.form-group label {
+  font-weight: 600;
+  color: #a13f6b;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #f7b4d7;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 1rem;
+  transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #ff5faf;
+  box-shadow: 0 0 12px rgba(255, 105, 180, 0.4);
+  outline: none;
+  transform: scale(1.02);
+}
+
+/* Botón */
+.btn {
+  background: #ff7cbc;
+  color: white;
+  border: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  display: block;
+  margin: 1.5rem auto;
+  transition: 0.3s ease;
+  box-shadow: 0 6px 12px rgba(255, 105, 180, 0.3);
+}
+
+.btn:hover {
+  background: #ff98d1;
+  transform: scale(1.08);
+}
+
+/* Información de contacto */
+.contact-info {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.contact-info h4 {
+  color: #c92a7b;
+  font-size: 1.4rem;
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes sparkle {
+  0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.7; }
+  50% { transform: scale(1.3) rotate(20deg); opacity: 1; }
+}

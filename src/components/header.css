@@ -1,0 +1,12 @@
+.logo {
+  color: #007BFF;   /* azul */
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;      /* gris oscuro */
+}
+
+nav a:hover {
+  color: #007BFF;   /* azul */
+}

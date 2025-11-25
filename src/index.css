@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Opcional: animaciones extra (si no quieres usar Framer Motion everywhere) */
+@keyframes subtleGlow {
+  0% { box-shadow: 0 0 0 rgba(255, 105, 180, 0); }
+  50% { box-shadow: 0 6px 18px rgba(255, 105, 180, 0.12); }
+  100% { box-shadow: 0 0 0 rgba(255, 105, 180, 0); }
+}
+
+.subtle-glow {
+  animation: subtleGlow 3s ease-in-out infinite;
+}
